@@ -1,0 +1,13 @@
+# セーブデータ・ログ（ゴーストを起動すると作られる）
+profile/
+/ghost/master/satori_savedata.*
+/ghost/master/satori_savebackup.*
+/ghost/master/ssp_shiori_log.txt
+
+# 追加シェル（master 以外）
+/shell/*/
+!/shell/master/
+
+# 配布用の nar は Releases に置く
+*.nar
+/build/

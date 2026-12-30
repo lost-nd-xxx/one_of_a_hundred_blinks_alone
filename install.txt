@@ -1,0 +1,4 @@
+charset,UTF-8
+name,白いバラをあなたへ - 夜宵町往来
+type,ghost
+directory,one_of_a_hundred_blinks_alone

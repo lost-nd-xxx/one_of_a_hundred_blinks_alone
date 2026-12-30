@@ -1,0 +1,110 @@
+＃システムイベント
+
+
+
+＊OnMouseDoubleClick
+＞（Ｒ３）（Ｒ４）つつかれ
+＞OnTalk
+
+
+
+＊OnShellChanging
+：φ（shellφ：\_?（Ｒ０）\_?に変更しますφ）
+＊OnShellChanged
+：φ（shellφ：\_?（Ｒ０）\_?に変更しましたφ）
+
+
+
+＊OnInstallBegin
+：φ（インストール確認φ）
+＊OnInstallComplete
+＞（Ｒ１）をインストール
+：（Ｒ１）/\_?（Ｒ０）\_?
+φ（インストール完了φ）
+＊OnInstallFailure
+：φ（インストール失敗φ）
+＊OnInstallRefuse
+：φ（accept違いによりインストール失敗φ）
+
+
+
+＊OnUpdatedataCreating
+：φ（アップデートファイル作成開始φ）
+＊OnUpdatedataCreated
+：φ（アップデートファイル作成完了φ）
+＊OnNarCreating
+：φ（Narアーカイブ作成開始φ）
+＊OnNarCreated
+：φ（Narアーカイブ作成完了φ）
+
+
+
+＊OnChoiceSelect
+＞（Ｒ０）
+：φ（選択肢のジャンプ先「（Ｒ０）」がありませんφ）
+
+
+
+＊OnKeyPress
+＞（Ｒ０）が押された
+
+＊tが押された
+＞OnTalk
+
+
+
+＃check-dic: no-run（入力ボックスから呼ばれ、Reference が無いと「＄0」の誤りになる）
+＊OnUserInput
+＞（Ｒ０）を空打ちされた	（is_empty（バイト値,1）（Ｒ１））
+＄（Ｒ０）	（replace（バイト値,1）（Ｒ１）（バイト値,1）\（バイト値,1）\\）
+＞（Ｒ０）を教えてもらった
+
+＊OnUserInputCancel
+＞（Ｒ０）を空打ちされた	（compare,（Ｒ１）,close）
+
+
+
+＃起動時に必ず呼ばれる部分
+＊OnSatoriLoad
+＄文「＊」の重複回避	有効、起動中
+＄単語群「＊」の重複回避	有効、起動中
+＄なでられカウント0head	0
+＄なでられカウント0neck	0
+＄トーク予約のキャンセル	＊
+＄黙り中	0
+＄デフォルトサーフェス0【タブ】0
+＄不穏トーククールダウン	5
+＄トーク聞き返し不要フラグ	0
+
+
+
+＊OnUpdateBegin
+：φ（ネットワーク更新開始φ）
+
+＊OnUpdateReady
+：φ（更新ファイル確認...φ）
+
+＊OnUpdateComplete
+＞ネットワーク更新（Ｒ０）
+：φ（更新成功、完了φ）
+
+＊OnUpdateFailure
+：φ（更新失敗φ）
+φ（理由φ：（Ｒ０）φ）
+
+＊ネットワーク更新none
+：φ（更新はありませんφ）
+
+＊ネットワーク更新changed
+：φ（更新完了φ）
+
+
+
+＃バルーンが閉じたときに表情を戻す
+＊OnBalloonClose
+\1\s[（デフォルトサーフェス1）]\0\s[（デフォルトサーフェス0）]\e
+
+＊OnBalloonTimeout
+\1\s[（デフォルトサーフェス1）]\0\s[（デフォルトサーフェス0）]\e
+
+

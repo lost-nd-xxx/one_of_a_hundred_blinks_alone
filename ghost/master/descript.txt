@@ -1,0 +1,21 @@
+charset,UTF-8
+
+craftman,lost_nd_xxx
+craftmanw,ろすえん
+craftmanurl,https://lnx.flop.jp/
+
+name,白いバラをあなたへ - 夜宵町往来
+type,ghost
+
+sakura.name,来人
+kero.name,懺悔室
+
+shiori,satori.dll
+icon,cross.ico
+
+readme,readme.md
+readme.charset,UTF-8
+
+homeurl,https://raw.githubusercontent.com/lost-nd-xxx/one_of_a_hundred_blinks_alone/main/
+metainfo,https://raw.githubusercontent.com/lost-nd-xxx/one_of_a_hundred_blinks_alone/main/.ukagaka/
+githubrepo,https://github.com/lost-nd-xxx/one_of_a_hundred_blinks_alone

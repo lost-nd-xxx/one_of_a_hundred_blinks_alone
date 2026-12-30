@@ -1,0 +1,52 @@
+# Files excluded when creating the .nar (gitignore syntax).
+# Used by SSP and by build-nar.ps1 of ukagaka-developer. .updateignore includes this file.
+# https://ssp.shillest.net/ukadoc/manual/descript_install.html
+
+# git metadata
+.git
+.gitmodules
+
+# needed only by network updates (.updateignore includes it again)
+/delete.txt
+
+# network update files
+updates2.dau
+updates.txt
+
+# runtime data (SATORI writes the save data when the ghost is closed)
+profile/
+satori_savedata.txt
+satori_savedata.sat
+satori_savedata.tmp
+satori_savebackup.txt
+satori_savebackup.sat
+
+# このゴーストの開発用ファイル（旧 developer_options.txt から移行）
+/_docs/
+/.github/
+/.gitignore
+/ghost/master/dic_debug.txt
+/_workspace/
+/scripts/
+/package.json
+
+# files for developing the ghost with ukagaka-developer (not shipped in the nar or in network updates)
+/AGENTS.md
+/CLAUDE.md
+/GHOST.md
+/.mcp.json
+/.claude/
+/.agents/
+/build/
+
+# files of the repository (git, editor, GitHub); the nar does not need them
+/.github/
+/.gitignore
+/.gitattributes
+/.editorconfig
+/.narignore
+/.updateignore
+/.githooks/
+
+# balloon images of sstp.ps1 -Balloon, left only when the script was stopped midway
+/ghost/master/devkit-balloon-*/

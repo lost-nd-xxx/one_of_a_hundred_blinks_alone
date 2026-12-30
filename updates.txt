@@ -2,12 +2,12 @@ charset,UTF-8
 file,install.txt6fd75f9bc51ad3ae4d7ca95f5f1f15aesize=116date=2026-12-27T08:16:54
 file,readme.md1e5524c30aeb7ed805d825a0864c6d8asize=3200date=2026-12-30T21:00:47
 file,thumbnail.png285a95280ed691d09e515edf5607cb79size=87060date=2026-12-30T20:43:30
-file,.ukagaka/descript.txt21af6f710df76e862d41c75288bbb97esize=380date=2026-12-30T20:43:10
+file,.ukagaka/descript.txt7cf0e88e14ce4c5eabf695af50cc78absize=395date=2026-12-30T21:35:32
 file,.ukagaka/icon.png255c14f99cab4652851994bf89a1df10size=344date=2026-12-30T20:43:30
 file,.ukagaka/preview/sakura.png20701f6c599e651d930f3aa27d3135f5size=98658date=2026-12-30T20:43:29
 file,ghost/master/cross.ico5bb016a30230c22798862fab21b3aa4csize=318date=2026-10-18T23:24:25
-file,ghost/master/descript.txt9a1855842cc9bef8ed2fbc39123d20edsize=531date=2026-12-30T20:43:10
-file,ghost/master/dic_bootend.txtb9371cab7b2567970df8e86800f08c0csize=7462date=2026-12-30T20:07:08
+file,ghost/master/descript.txte24dd25d9a972b6545769d0a2b641eb7size=546date=2026-12-30T21:35:32
+file,ghost/master/dic_bootend.txtbc4f40aa9acdca02b2e830b32704910csize=10006date=2026-12-30T21:36:04
 file,ghost/master/dic_calendar.txtfae45601abafa49e4e475759ad2fca62size=49532date=2026-12-30T20:13:17
 file,ghost/master/dic_event.txt378faa1e0398c5cc51ce019bde3fb5e0size=2753date=2026-10-26T15:08:08
 file,ghost/master/dic_menu.txtcfb2c29891102152b8a6f860bf7ad00asize=5756date=2026-10-18T23:10:56

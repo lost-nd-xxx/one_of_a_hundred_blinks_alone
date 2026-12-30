@@ -2,8 +2,8 @@
 type,ghost
 name,白いバラをあなたへ - 夜宵町往来
 uuid,ixTmS2YPuE7cRuV9gMgFiw==
-sakura.name,来人
-kero.name,懺悔室
+sakura.name,教会の来人
+kero.name,静謐な空気
 has_terms,0
 craftman,ろすえん
 craftmanurl,https://lnx.flop.jp/

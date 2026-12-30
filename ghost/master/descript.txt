@@ -7,8 +7,8 @@ craftmanurl,https://lnx.flop.jp/
 name,白いバラをあなたへ - 夜宵町往来
 type,ghost
 
-sakura.name,来人
-kero.name,懺悔室
+sakura.name,教会の来人
+kero.name,静謐な空気
 
 shiori,satori.dll
 icon,cross.ico

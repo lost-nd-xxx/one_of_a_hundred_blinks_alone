@@ -148,16 +148,36 @@ collisionex2,neck,region,atari.png,200,200,200
 collisionex3,left_hand,region,atari.png,100,100,100
 collisionex4,book,region,atari.png,120,120,100
 }
+
+//当たり判定の上のカーソル
+//  頭：開いた手
+//  首・左手：乗せると開いた手、押すと握った手
+//  聖書：指差し
+//  face：SSP のバックログ用の隠し判定なので矢印
 sakura.cursor
 {
+//乗せたとき
 mouseup0,head,system:hand
-mousedown0,head,system:hand
 mouseup1,face,system:arrow
-mousedown1,face,system:arrow
 mouseup2,neck,system:hand
-mousedown2,neck,system:grip
 mouseup3,left_hand,system:hand
-mousedown3,left_hand,system:grip
 mouseup4,book,system:finger
+//押したとき
+mousedown0,head,system:hand
+mousedown1,face,system:arrow
+mousedown2,neck,system:grip
+mousedown3,left_hand,system:grip
 mousedown4,book,system:finger
+//しばらく動かさないとき（指定しないと矢印に戻る）
+mousehover0,head,system:hand
+mousehover1,face,system:arrow
+mousehover2,neck,system:hand
+mousehover3,left_hand,system:hand
+mousehover4,book,system:finger
+//ホイールを回したとき（指定しないと矢印に戻る）
+mousewheel0,head,system:hand
+mousewheel1,face,system:arrow
+mousewheel2,neck,system:hand
+mousewheel3,left_hand,system:hand
+mousewheel4,book,system:finger
 }

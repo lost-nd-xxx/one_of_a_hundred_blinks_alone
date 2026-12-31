@@ -6,14 +6,14 @@ thumbnail.png285a95280ed691d09e515edf5607cb79size=87060date=2026-12-30T20:43:
 .ukagaka/preview/sakura.png20701f6c599e651d930f3aa27d3135f5size=98658date=2026-12-30T20:43:29
 ghost/master/cross.ico5bb016a30230c22798862fab21b3aa4csize=318date=2026-10-18T23:24:25
 ghost/master/descript.txte24dd25d9a972b6545769d0a2b641eb7size=546date=2026-12-30T21:35:32
-ghost/master/dic_bootend.txtbc4f40aa9acdca02b2e830b32704910csize=10006date=2026-12-30T21:36:04
+ghost/master/dic_bootend.txte93b7b1e921935d138c53a4fdb4c56e7size=10012date=2026-12-31T22:24:34
 ghost/master/dic_calendar.txtfae45601abafa49e4e475759ad2fca62size=49532date=2026-12-30T20:13:17
 ghost/master/dic_event.txt378faa1e0398c5cc51ce019bde3fb5e0size=2753date=2026-10-26T15:08:08
 ghost/master/dic_menu.txtcfb2c29891102152b8a6f860bf7ad00asize=5756date=2026-10-18T23:10:56
 ghost/master/dic_resource.txt24bde88434915fcdb6c130beade3eaa7size=1464date=2026-12-30T21:07:34
 ghost/master/dic_seasontalk.txt1ea41c38afb91723b1604a167b9d3364size=11084date=2026-12-30T20:07:08
 ghost/master/dic_talk.txt637fb4c8aa28ab3975166b8393513a0bsize=57076date=2026-12-30T20:27:20
-ghost/master/dic_touch.txt4dd171003189e52c04dea81e16a53c9dsize=14718date=2026-10-19T01:22:10
+ghost/master/dic_touch.txtac9a9faa98d832544c5bbd1b0b0a6191size=14724date=2026-12-31T22:22:31
 ghost/master/dic_username.txt100c6385a010a70bcbd93505e6ce1d6bsize=4251date=2026-10-19T01:19:47
 ghost/master/replace.txt71bed5fb658f61d8333ec9cd61a423d2size=16date=2026-07-14T22:44:47
 ghost/master/replace_after.txt43288aa620cbbc50a348316ee499b002size=68date=2026-07-20T00:03:25
@@ -34,5 +34,5 @@ shell/master/surface102.pngb4dfbead1c9d625b3103e8ed23703099size=11193date=202
 shell/master/surface103.png3440bb947a5a1aee46c2fb580f0692c2size=12886date=2026-10-12T03:36:22
 shell/master/surface110.pngf6a2b6ed7d37a91f8cce0166656ebf5asize=5736date=2026-10-12T03:36:22
 shell/master/surface111.png37f6f64a5dcee53125a81164460f4e57size=3925date=2026-10-12T03:36:23
-shell/master/surfaces.txt370dc4811559e093204fbc397e9f0a52size=4113date=2026-10-18T23:58:44
+shell/master/surfaces.txt6808de93a20ce6dad7a580b089fb068bsize=4843date=2026-12-31T22:22:32
 shell/master/surfacetable.txt51de6490f7e63bb8744289821534f59csize=956date=2026-10-18T22:42:50
